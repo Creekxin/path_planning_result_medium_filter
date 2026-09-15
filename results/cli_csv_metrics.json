@@ -1,0 +1,24 @@
+{
+  "n_points": 120.0,
+  "max_point_deviation": 1.7120683008156194,
+  "max_axis_deviation": 1.5807480289312394,
+  "mean_axis_deviation": 0.15280211324136672,
+  "rmse": 0.32408750532289515,
+  "roughness_before": 2104.0189444254106,
+  "roughness_after": 947.0636126537435,
+  "jitter_reduction_ratio": 0.5498787617084036,
+  "path_length_before": 375.0566631558387,
+  "path_length_after": 333.3387469354822,
+  "path_length_delta": -41.71791622035647,
+  "orientation_max_change": 0.0,
+  "process_max_change": 0.0,
+  "config": {
+    "window": 7,
+    "boundary": "nearest",
+    "passes": 2,
+    "preserve_endpoints": 2,
+    "resample_spacing": 1.0,
+    "axes": null
+  },
+  "input_file": "D:\\Code\\PythonProject\\path_planning_result_medium_filter\\data\\sample_welding_path.csv"
+}

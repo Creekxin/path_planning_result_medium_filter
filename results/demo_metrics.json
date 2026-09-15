@@ -1,0 +1,107 @@
+{
+  "input": {
+    "file": "data\\sample_welding_path.json",
+    "n_points": 120
+  },
+  "config": {
+    "window": 5,
+    "boundary": "nearest",
+    "passes": 1,
+    "preserve_endpoints": 2,
+    "resample_spacing": null,
+    "axes": null
+  },
+  "preserve_endpoints": 2,
+  "results": {
+    "median_w3": {
+      "n_points": 120.0,
+      "max_point_deviation": 6.21028439136162,
+      "max_axis_deviation": 5.487035124725821,
+      "mean_axis_deviation": 0.25665705221034313,
+      "rmse": 0.7478667303887212,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 323.7733428960581,
+      "jitter_reduction_ratio": 0.8461167154929302,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 310.29868678292553,
+      "path_length_delta": -64.7579764958848,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    },
+    "median_w5": {
+      "n_points": 120.0,
+      "max_point_deviation": 6.235278391663391,
+      "max_axis_deviation": 5.487035124725821,
+      "mean_axis_deviation": 0.2851829361746175,
+      "rmse": 0.7600064991663316,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 283.89222383323636,
+      "jitter_reduction_ratio": 0.8650714494939153,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 310.5872927720285,
+      "path_length_delta": -64.46937050678184,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    },
+    "median_w7": {
+      "n_points": 120.0,
+      "max_point_deviation": 6.235278391663391,
+      "max_axis_deviation": 5.487035124725821,
+      "mean_axis_deviation": 0.2885324893153315,
+      "rmse": 0.7622341064186957,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 277.5321813087657,
+      "jitter_reduction_ratio": 0.8680942562034362,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 310.0003089954284,
+      "path_length_delta": -65.05635428338195,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    },
+    "median_w9": {
+      "n_points": 120.0,
+      "max_point_deviation": 6.235278391663391,
+      "max_axis_deviation": 5.487035124725821,
+      "mean_axis_deviation": 0.2994292489127531,
+      "rmse": 0.7652918520266777,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 275.3545995010363,
+      "jitter_reduction_ratio": 0.8691292192360902,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 309.8244968663533,
+      "path_length_delta": -65.23216641245705,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    },
+    "mean_w5": {
+      "n_points": 120.0,
+      "max_point_deviation": 6.7098404824935,
+      "max_axis_deviation": 4.841096590368025,
+      "mean_axis_deviation": 0.49965310040715855,
+      "rmse": 0.8980328177463668,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 56.146387463585604,
+      "jitter_reduction_ratio": 0.9733146946600949,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 305.31584755347353,
+      "path_length_delta": -69.7408157253368,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    },
+    "median_resample1.0_w5": {
+      "n_points": 120.0,
+      "max_point_deviation": 1.3446098962211865,
+      "max_axis_deviation": 1.2240965853230747,
+      "mean_axis_deviation": 0.11744046013538291,
+      "rmse": 0.2424951655098239,
+      "roughness_before": 2104.0189253380745,
+      "roughness_after": 1191.1848427470086,
+      "jitter_reduction_ratio": 0.43385260065775855,
+      "path_length_before": 375.05666327881033,
+      "path_length_after": 342.2312995358827,
+      "path_length_delta": -32.82536374292761,
+      "orientation_max_change": 0.0,
+      "process_max_change": 0.0
+    }
+  }
+}
